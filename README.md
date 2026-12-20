@@ -19,6 +19,9 @@ The player (`@`) moves around a grid to reach the destination (`G`) using keyboa
 - Winning message.
 - Quit option.
 
+## 📸 Game Screenshot
+
+![GridQuest Gameplay](gridquest.png..png)
 ## 🕹️ Game Controls
 
 | Key | Action |
